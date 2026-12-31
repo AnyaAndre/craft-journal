@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Sewing Journal",
+    "slug": "sewing-journal",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.example.sewingjournal",
+      "infoPlist": {
+        "CFBundleAllowMixedLocalizations": true,
+        "CFBundleDevelopmentRegion": "en"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png"
+    },
+    "scheme": "sewingjournal",
+    "plugins": [
+      "expo-sqlite",
+      [
+        "expo-localization",
+        {
+          "supportedLocales": [
+            "en",
+            "ru"
+          ]
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Choose photos of your projects and fabrics.",
+          "cameraPermission": "Take photos of your projects and fabrics.",
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "locales": {
+      "en": "./locales/en.json",
+      "ru": "./locales/ru.json"
+    }
+  }
+}

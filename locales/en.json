@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Sewing Journal",
+    "NSCameraUsageDescription": "Take photos of your projects and fabrics.",
+    "NSPhotoLibraryUsageDescription": "Choose photos of your projects and fabrics."
+  }
+}

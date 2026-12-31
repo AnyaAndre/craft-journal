@@ -1,0 +1,1413 @@
+{
+ "now": "2026-12-30",
+ "data": {
+  "version": 1,
+  "settings": {
+   "currency": "EUR"
+  },
+  "fabrics": [
+   {
+    "id": "s-f1",
+    "name": "Washed linen, raspberry",
+    "status": "in_stock",
+    "swatch": {
+     "color": "#C2416B",
+     "pattern": "plain"
+    },
+    "composition": [
+     {
+      "material": "Linen",
+      "pct": 100
+     }
+    ],
+    "pricePerMeter": 18.5,
+    "purchasedCm": 350,
+    "purchasedAt": "2026-11-20",
+    "createdAt": "2026-11-20",
+    "adjustments": [],
+    "store": "The Cloth Room",
+    "notes": "Shrinks about 5% on the first wash."
+   },
+   {
+    "id": "s-f2",
+    "name": "Blue gingham",
+    "status": "in_stock",
+    "swatch": {
+     "color": "#4C78B8",
+     "pattern": "gingham"
+    },
+    "composition": [
+     {
+      "material": "Cotton",
+      "pct": 100
+     }
+    ],
+    "pricePerMeter": 12,
+    "purchasedCm": 300,
+    "purchasedAt": "2026-09-25",
+    "createdAt": "2026-09-25",
+    "adjustments": [
+     {
+      "id": "myazy0au1zl9nz",
+      "date": "2026-10-03",
+      "cm": -15,
+      "kind": "correction"
+     }
+    ],
+    "store": "The Cloth Room"
+   },
+   {
+    "id": "s-f3",
+    "name": "Wool herringbone",
+    "status": "in_stock",
+    "swatch": {
+     "color": "#6B5A74",
+     "pattern": "herringbone"
+    },
+    "composition": [
+     {
+      "material": "Wool",
+      "pct": 80
+     },
+     {
+      "material": "Polyamide",
+      "pct": 20
+     }
+    ],
+    "pricePerMeter": 39,
+    "purchasedCm": 220,
+    "purchasedAt": "2026-10-31",
+    "createdAt": "2026-10-31",
+    "adjustments": []
+   },
+   {
+    "id": "s-f4",
+    "name": "Mustard dots",
+    "status": "in_stock",
+    "swatch": {
+     "color": "#DC9A1E",
+     "pattern": "dots"
+    },
+    "composition": [
+     {
+      "material": "Cotton",
+      "pct": 70
+     },
+     {
+      "material": "Linen",
+      "pct": 30
+     }
+    ],
+    "pricePerMeter": 14,
+    "purchasedCm": 180,
+    "purchasedAt": "2026-08-22",
+    "createdAt": "2026-08-22",
+    "adjustments": [
+     {
+      "id": "myazy0au0kczuu",
+      "date": "2026-10-02",
+      "cm": -25,
+      "kind": "used"
+     }
+    ]
+   },
+   {
+    "id": "s-f5",
+    "name": "Striped viscose",
+    "status": "want",
+    "swatch": {
+     "color": "#2F7F79",
+     "pattern": "stripe"
+    },
+    "composition": [
+     {
+      "material": "Viscose",
+      "pct": 95
+     },
+     {
+      "material": "Elastane",
+      "pct": 5
+     }
+    ],
+    "pricePerMeter": 16,
+    "purchasedCm": 250,
+    "purchasedAt": "2026-12-30",
+    "createdAt": "2026-12-30",
+    "adjustments": [],
+    "notes": "Seen online, order a sample first."
+   }
+  ],
+  "projects": [
+   {
+    "id": "s-p1",
+    "name": "Wrap summer dress",
+    "status": "in_progress",
+    "statusLog": [
+     {
+      "status": "planned",
+      "date": "2026-11-22"
+     },
+     {
+      "status": "in_progress",
+      "date": "2026-12-10"
+     }
+    ],
+    "createdAt": "2026-11-22",
+    "timeAdjustMin": 45,
+    "supplies": [
+     {
+      "id": "s-s1",
+      "name": "Matching thread",
+      "qty": "1 spool",
+      "done": true
+     },
+     {
+      "id": "s-s2",
+      "name": "Light interfacing",
+      "qty": "50 cm",
+      "done": false
+     }
+    ],
+    "expenses": [
+     {
+      "id": "s-x1",
+      "name": "Matching thread",
+      "amount": 3.9,
+      "category": "thread",
+      "date": "2026-11-24",
+      "supplyId": "s-s1"
+     },
+     {
+      "id": "s-x2",
+      "name": "PDF pattern",
+      "amount": 14,
+      "category": "patterns",
+      "date": "2026-11-22"
+     }
+    ],
+    "due": {
+     "y": 2027,
+     "m": 4
+    },
+    "estimateMin": 900,
+    "notes": "Lengthen the bodice by 2 cm next time.",
+    "refPhoto": "abc.jpg",
+    "patternUrl": "https://example.com/x"
+   },
+   {
+    "id": "s-p2",
+    "name": "Gingham picnic blouse",
+    "status": "completed",
+    "statusLog": [
+     {
+      "status": "planned",
+      "date": "2026-09-26"
+     },
+     {
+      "status": "in_progress",
+      "date": "2026-10-01"
+     },
+     {
+      "status": "completed",
+      "date": "2026-10-29"
+     }
+    ],
+    "createdAt": "2026-09-26",
+    "completedAt": "2026-10-29",
+    "timeAdjustMin": 0,
+    "supplies": [],
+    "expenses": [
+     {
+      "id": "s-x3",
+      "name": "Shell buttons",
+      "amount": 7.5,
+      "category": "accessories",
+      "date": "2026-10-11"
+     }
+    ],
+    "estimateMin": 480,
+    "notes": "First time doing a proper button placket. Go slowly around the collar."
+   },
+   {
+    "id": "s-p3",
+    "name": "Winter waistcoat",
+    "status": "on_hold",
+    "statusLog": [
+     {
+      "status": "planned",
+      "date": "2026-11-02"
+     },
+     {
+      "status": "on_hold",
+      "date": "2026-11-30"
+     }
+    ],
+    "createdAt": "2026-11-02",
+    "timeAdjustMin": 0,
+    "supplies": [],
+    "expenses": [
+     {
+      "id": "u1",
+      "name": "",
+      "amount": 12.4,
+      "category": "tools",
+      "date": "2026-11-03"
+     }
+    ],
+    "due": {
+     "y": 2027
+    },
+    "estimateMin": 1200
+   },
+   {
+    "id": "s-p4",
+    "name": "Drawstring project bag",
+    "status": "completed",
+    "statusLog": [
+     {
+      "status": "in_progress",
+      "date": "2026-08-24"
+     },
+     {
+      "status": "completed",
+      "date": "2026-08-31"
+     }
+    ],
+    "createdAt": "2026-08-24",
+    "completedAt": "2026-08-31",
+    "timeAdjustMin": 0,
+    "supplies": [],
+    "expenses": [],
+    "estimateMin": 120
+   },
+   {
+    "id": "s-p5",
+    "name": "Pleated trousers",
+    "status": "planned",
+    "statusLog": [
+     {
+      "status": "planned",
+      "date": "2026-12-24"
+     }
+    ],
+    "createdAt": "2026-12-24",
+    "timeAdjustMin": 0,
+    "supplies": [],
+    "expenses": []
+   }
+  ],
+  "allocations": [
+   {
+    "id": "s-a1",
+    "projectId": "s-p1",
+    "fabricId": "s-f1",
+    "cm": 260
+   },
+   {
+    "id": "s-a2",
+    "projectId": "s-p2",
+    "fabricId": "s-f2",
+    "cm": 180,
+    "usedCm": 165,
+    "usedAt": "2026-10-29"
+   },
+   {
+    "id": "s-a3",
+    "projectId": "s-p3",
+    "fabricId": "s-f3",
+    "cm": 120
+   },
+   {
+    "id": "s-a4",
+    "projectId": "s-p4",
+    "fabricId": "s-f4",
+    "cm": 60,
+    "usedCm": 55,
+    "usedAt": "2026-08-31"
+   },
+   {
+    "id": "s-a5",
+    "projectId": "s-p5",
+    "fabricId": "s-f5",
+    "cm": 220
+   }
+  ],
+  "entries": [
+   {
+    "id": "u2",
+    "date": "2025-06-10",
+    "activities": [
+     {
+      "type": "draft_pattern",
+      "projectIds": [
+       "s-p1",
+       "s-p3"
+      ],
+      "minutes": 75
+     },
+     {
+      "type": "online_shopping",
+      "projectIds": [],
+      "minutes": 20
+     }
+    ]
+   },
+   {
+    "id": "s-e1",
+    "date": "2026-08-24",
+    "activities": [
+     {
+      "type": "cut_fabric",
+      "projectIds": [
+       "s-p4"
+      ],
+      "minutes": 30
+     }
+    ]
+   },
+   {
+    "id": "s-e2",
+    "date": "2026-08-31",
+    "activities": [
+     {
+      "type": "sew_machine",
+      "projectIds": [
+       "s-p4"
+      ],
+      "minutes": 95
+     }
+    ]
+   },
+   {
+    "id": "s-e3",
+    "date": "2026-09-25",
+    "activities": [
+     {
+      "type": "store_visit",
+      "projectIds": [
+       "s-p2"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s-e4",
+    "date": "2026-10-01",
+    "activities": [
+     {
+      "type": "prewash",
+      "projectIds": [
+       "s-p2"
+      ]
+     },
+     {
+      "type": "cut_pattern",
+      "projectIds": [
+       "s-p2"
+      ],
+      "minutes": 50
+     }
+    ]
+   },
+   {
+    "id": "s-e5",
+    "date": "2026-10-07",
+    "activities": [
+     {
+      "type": "cut_fabric",
+      "projectIds": [
+       "s-p2"
+      ],
+      "minutes": 70
+     }
+    ]
+   },
+   {
+    "id": "s-e6",
+    "date": "2026-10-15",
+    "activities": [
+     {
+      "type": "sew_machine",
+      "projectIds": [
+       "s-p2"
+      ],
+      "minutes": 180
+     }
+    ]
+   },
+   {
+    "id": "s-e7",
+    "date": "2026-10-22",
+    "activities": [
+     {
+      "type": "sew_machine",
+      "projectIds": [
+       "s-p2"
+      ],
+      "minutes": 150
+     },
+     {
+      "type": "serger",
+      "projectIds": [
+       "s-p2"
+      ],
+      "minutes": 40
+     }
+    ]
+   },
+   {
+    "id": "s-e8",
+    "date": "2026-10-29",
+    "activities": [
+     {
+      "type": "sew_machine",
+      "projectIds": [
+       "s-p2"
+      ],
+      "minutes": 90
+     }
+    ],
+    "note": "Buttons on. Finished!"
+   },
+   {
+    "id": "s-e9",
+    "date": "2026-11-20",
+    "activities": [
+     {
+      "type": "store_visit",
+      "projectIds": [
+       "s-p1",
+       "s-p3"
+      ],
+      "minutes": 60
+     }
+    ]
+   },
+   {
+    "id": "s-e10",
+    "date": "2026-12-03",
+    "activities": [
+     {
+      "type": "cut_pattern",
+      "projectIds": [
+       "s-p1"
+      ],
+      "minutes": 75
+     }
+    ]
+   },
+   {
+    "id": "s-e11",
+    "date": "2026-12-10",
+    "activities": [
+     {
+      "type": "prewash",
+      "projectIds": [
+       "s-p1"
+      ]
+     },
+     {
+      "type": "cut_fabric",
+      "projectIds": [
+       "s-p1"
+      ],
+      "minutes": 90
+     }
+    ]
+   },
+   {
+    "id": "s-e12",
+    "date": "2026-12-17",
+    "activities": [
+     {
+      "type": "sew_machine",
+      "projectIds": [
+       "s-p1"
+      ],
+      "minutes": 130
+     }
+    ]
+   },
+   {
+    "id": "s-e13",
+    "date": "2026-12-24",
+    "activities": [
+     {
+      "type": "patterns_search",
+      "projectIds": [
+       "s-p5"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s-e14",
+    "date": "2026-12-28",
+    "activities": [
+     {
+      "type": "sew_machine",
+      "projectIds": [
+       "s-p1"
+      ],
+      "minutes": 105
+     },
+     {
+      "type": "serger",
+      "projectIds": [
+       "s-p1"
+      ],
+      "minutes": 25
+     }
+    ],
+    "note": "Skirt panels joined."
+   }
+  ]
+ },
+ "stats": [
+  {
+   "period": {
+    "kind": "all"
+   },
+   "result": {
+    "projects": {
+     "created": 5,
+     "completed": 2,
+     "inProgress": 1,
+     "onHold": 1,
+     "planned": 1,
+     "completionRate": 0.4,
+     "avgMinPerCompleted": 352.5
+    },
+    "fabric": {
+     "purchased": 1050,
+     "consumed": 245,
+     "onHand": 790,
+     "byFibre": [
+      {
+       "label": "Cotton",
+       "value": 426
+      },
+      {
+       "label": "Linen",
+       "value": 404
+      },
+      {
+       "label": "Wool",
+       "value": 176
+      },
+      {
+       "label": "Polyamide",
+       "value": 44
+      }
+     ]
+    },
+    "money": {
+     "total": 249.55,
+     "byProject": [
+      {
+       "label": "Wrap summer dress",
+       "value": 66
+      },
+      {
+       "label": "Winter waistcoat",
+       "value": 59.199999999999996
+      },
+      {
+       "label": "Gingham picnic blouse",
+       "value": 27.3
+      },
+      {
+       "label": "Drawstring project bag",
+       "value": 7.7
+      },
+      {
+       "label": "Fabric not in a project",
+       "value": 89.35
+      }
+     ],
+     "byCategory": [
+      {
+       "label": "Fabric",
+       "value": 211.75
+      },
+      {
+       "label": "Patterns",
+       "value": 14
+      },
+      {
+       "label": "Tools",
+       "value": 12.4
+      },
+      {
+       "label": "Accessories",
+       "value": 7.5
+      },
+      {
+       "label": "Thread",
+       "value": 3.9
+      }
+     ]
+    },
+    "activity": {
+     "days": 15,
+     "minutes": 1285,
+     "avgMinPerDay": 98.84615384615384,
+     "timedDays": 13,
+     "byType": [
+      {
+       "label": "Machine sewing",
+       "value": 6,
+       "minutes": 750
+      },
+      {
+       "label": "Cutting fabric",
+       "value": 3,
+       "minutes": 190
+      },
+      {
+       "label": "Serger / overlocker",
+       "value": 2,
+       "minutes": 65
+      },
+      {
+       "label": "Cutting patterns",
+       "value": 2,
+       "minutes": 125
+      },
+      {
+       "label": "Preparing fabric",
+       "value": 2,
+       "minutes": 0
+      },
+      {
+       "label": "Store visit",
+       "value": 2,
+       "minutes": 60
+      },
+      {
+       "label": "Drafting patterns",
+       "value": 1,
+       "minutes": 75
+      },
+      {
+       "label": "Finding patterns",
+       "value": 1,
+       "minutes": 0
+      },
+      {
+       "label": "Online shopping",
+       "value": 1,
+       "minutes": 20
+      }
+     ]
+    },
+    "timeline": [
+     {
+      "label": "2025",
+      "value": 1
+     },
+     {
+      "label": "2026",
+      "value": 14
+     }
+    ]
+   }
+  },
+  {
+   "period": {
+    "kind": "year",
+    "y": 2025
+   },
+   "result": {
+    "projects": {
+     "created": 0,
+     "completed": 0,
+     "inProgress": 0,
+     "onHold": 0,
+     "planned": 0
+    },
+    "fabric": {
+     "purchased": 0,
+     "consumed": 0,
+     "onHand": 790,
+     "byFibre": []
+    },
+    "money": {
+     "total": 0,
+     "byProject": [],
+     "byCategory": []
+    },
+    "activity": {
+     "days": 1,
+     "minutes": 95,
+     "avgMinPerDay": 95,
+     "timedDays": 1,
+     "byType": [
+      {
+       "label": "Drafting patterns",
+       "value": 1,
+       "minutes": 75
+      },
+      {
+       "label": "Online shopping",
+       "value": 1,
+       "minutes": 20
+      }
+     ]
+    },
+    "timeline": [
+     {
+      "label": "Jan",
+      "value": 0
+     },
+     {
+      "label": "Feb",
+      "value": 0
+     },
+     {
+      "label": "Mar",
+      "value": 0
+     },
+     {
+      "label": "Apr",
+      "value": 0
+     },
+     {
+      "label": "May",
+      "value": 0
+     },
+     {
+      "label": "Jun",
+      "value": 1
+     },
+     {
+      "label": "Jul",
+      "value": 0
+     },
+     {
+      "label": "Aug",
+      "value": 0
+     },
+     {
+      "label": "Sep",
+      "value": 0
+     },
+     {
+      "label": "Oct",
+      "value": 0
+     },
+     {
+      "label": "Nov",
+      "value": 0
+     },
+     {
+      "label": "Dec",
+      "value": 0
+     }
+    ]
+   }
+  },
+  {
+   "period": {
+    "kind": "year",
+    "y": 2026
+   },
+   "result": {
+    "projects": {
+     "created": 5,
+     "completed": 2,
+     "inProgress": 1,
+     "onHold": 1,
+     "planned": 1,
+     "completionRate": 0.4,
+     "avgMinPerCompleted": 352.5
+    },
+    "fabric": {
+     "purchased": 1050,
+     "consumed": 245,
+     "onHand": 790,
+     "byFibre": [
+      {
+       "label": "Cotton",
+       "value": 426
+      },
+      {
+       "label": "Linen",
+       "value": 404
+      },
+      {
+       "label": "Wool",
+       "value": 176
+      },
+      {
+       "label": "Polyamide",
+       "value": 44
+      }
+     ]
+    },
+    "money": {
+     "total": 249.55,
+     "byProject": [
+      {
+       "label": "Wrap summer dress",
+       "value": 66
+      },
+      {
+       "label": "Winter waistcoat",
+       "value": 59.199999999999996
+      },
+      {
+       "label": "Gingham picnic blouse",
+       "value": 27.3
+      },
+      {
+       "label": "Drawstring project bag",
+       "value": 7.7
+      },
+      {
+       "label": "Fabric not in a project",
+       "value": 89.35
+      }
+     ],
+     "byCategory": [
+      {
+       "label": "Fabric",
+       "value": 211.75
+      },
+      {
+       "label": "Patterns",
+       "value": 14
+      },
+      {
+       "label": "Tools",
+       "value": 12.4
+      },
+      {
+       "label": "Accessories",
+       "value": 7.5
+      },
+      {
+       "label": "Thread",
+       "value": 3.9
+      }
+     ]
+    },
+    "activity": {
+     "days": 14,
+     "minutes": 1190,
+     "avgMinPerDay": 99.16666666666667,
+     "timedDays": 12,
+     "byType": [
+      {
+       "label": "Machine sewing",
+       "value": 6,
+       "minutes": 750
+      },
+      {
+       "label": "Cutting fabric",
+       "value": 3,
+       "minutes": 190
+      },
+      {
+       "label": "Serger / overlocker",
+       "value": 2,
+       "minutes": 65
+      },
+      {
+       "label": "Cutting patterns",
+       "value": 2,
+       "minutes": 125
+      },
+      {
+       "label": "Preparing fabric",
+       "value": 2,
+       "minutes": 0
+      },
+      {
+       "label": "Store visit",
+       "value": 2,
+       "minutes": 60
+      },
+      {
+       "label": "Finding patterns",
+       "value": 1,
+       "minutes": 0
+      }
+     ]
+    },
+    "timeline": [
+     {
+      "label": "Jan",
+      "value": 0
+     },
+     {
+      "label": "Feb",
+      "value": 0
+     },
+     {
+      "label": "Mar",
+      "value": 0
+     },
+     {
+      "label": "Apr",
+      "value": 0
+     },
+     {
+      "label": "May",
+      "value": 0
+     },
+     {
+      "label": "Jun",
+      "value": 0
+     },
+     {
+      "label": "Jul",
+      "value": 0
+     },
+     {
+      "label": "Aug",
+      "value": 2
+     },
+     {
+      "label": "Sep",
+      "value": 1
+     },
+     {
+      "label": "Oct",
+      "value": 5
+     },
+     {
+      "label": "Nov",
+      "value": 1
+     },
+     {
+      "label": "Dec",
+      "value": 5
+     }
+    ]
+   }
+  },
+  {
+   "period": {
+    "kind": "month",
+    "y": 2026,
+    "m": 8
+   },
+   "result": {
+    "projects": {
+     "created": 1,
+     "completed": 1,
+     "inProgress": 0,
+     "onHold": 0,
+     "planned": 0,
+     "completionRate": 1,
+     "avgMinPerCompleted": 125
+    },
+    "fabric": {
+     "purchased": 180,
+     "consumed": 55,
+     "onHand": 790,
+     "byFibre": [
+      {
+       "label": "Cotton",
+       "value": 126
+      },
+      {
+       "label": "Linen",
+       "value": 54
+      }
+     ]
+    },
+    "money": {
+     "total": 25.2,
+     "byProject": [
+      {
+       "label": "Drawstring project bag",
+       "value": 7.7
+      },
+      {
+       "label": "Fabric not in a project",
+       "value": 17.5
+      }
+     ],
+     "byCategory": [
+      {
+       "label": "Fabric",
+       "value": 25.2
+      }
+     ]
+    },
+    "activity": {
+     "days": 2,
+     "minutes": 125,
+     "avgMinPerDay": 62.5,
+     "timedDays": 2,
+     "byType": [
+      {
+       "label": "Machine sewing",
+       "value": 1,
+       "minutes": 95
+      },
+      {
+       "label": "Cutting fabric",
+       "value": 1,
+       "minutes": 30
+      }
+     ]
+    },
+    "timeline": []
+   }
+  },
+  {
+   "period": {
+    "kind": "month",
+    "y": 2026,
+    "m": 9
+   },
+   "result": {
+    "projects": {
+     "created": 1,
+     "completed": 0,
+     "inProgress": 0,
+     "onHold": 0,
+     "planned": 1,
+     "completionRate": 1
+    },
+    "fabric": {
+     "purchased": 300,
+     "consumed": 0,
+     "onHand": 790,
+     "byFibre": [
+      {
+       "label": "Cotton",
+       "value": 300
+      }
+     ]
+    },
+    "money": {
+     "total": 36,
+     "byProject": [
+      {
+       "label": "Gingham picnic blouse",
+       "value": 19.8
+      },
+      {
+       "label": "Fabric not in a project",
+       "value": 16.2
+      }
+     ],
+     "byCategory": [
+      {
+       "label": "Fabric",
+       "value": 36
+      }
+     ]
+    },
+    "activity": {
+     "days": 1,
+     "minutes": 0,
+     "timedDays": 0,
+     "byType": [
+      {
+       "label": "Store visit",
+       "value": 1,
+       "minutes": 0
+      }
+     ]
+    },
+    "timeline": []
+   }
+  },
+  {
+   "period": {
+    "kind": "month",
+    "y": 2026,
+    "m": 10
+   },
+   "result": {
+    "projects": {
+     "created": 0,
+     "completed": 1,
+     "inProgress": 0,
+     "onHold": 0,
+     "planned": 0,
+     "avgMinPerCompleted": 580
+    },
+    "fabric": {
+     "purchased": 220,
+     "consumed": 190,
+     "onHand": 790,
+     "byFibre": [
+      {
+       "label": "Wool",
+       "value": 176
+      },
+      {
+       "label": "Polyamide",
+       "value": 44
+      }
+     ]
+    },
+    "money": {
+     "total": 93.3,
+     "byProject": [
+      {
+       "label": "Winter waistcoat",
+       "value": 46.8
+      },
+      {
+       "label": "Gingham picnic blouse",
+       "value": 7.5
+      },
+      {
+       "label": "Fabric not in a project",
+       "value": 39
+      }
+     ],
+     "byCategory": [
+      {
+       "label": "Fabric",
+       "value": 85.8
+      },
+      {
+       "label": "Accessories",
+       "value": 7.5
+      }
+     ]
+    },
+    "activity": {
+     "days": 5,
+     "minutes": 580,
+     "avgMinPerDay": 116,
+     "timedDays": 5,
+     "byType": [
+      {
+       "label": "Machine sewing",
+       "value": 3,
+       "minutes": 420
+      },
+      {
+       "label": "Serger / overlocker",
+       "value": 1,
+       "minutes": 40
+      },
+      {
+       "label": "Cutting fabric",
+       "value": 1,
+       "minutes": 70
+      },
+      {
+       "label": "Cutting patterns",
+       "value": 1,
+       "minutes": 50
+      },
+      {
+       "label": "Preparing fabric",
+       "value": 1,
+       "minutes": 0
+      }
+     ]
+    },
+    "timeline": []
+   }
+  },
+  {
+   "period": {
+    "kind": "month",
+    "y": 2026,
+    "m": 11
+   },
+   "result": {
+    "projects": {
+     "created": 2,
+     "completed": 0,
+     "inProgress": 0,
+     "onHold": 1,
+     "planned": 1,
+     "completionRate": 0
+    },
+    "fabric": {
+     "purchased": 350,
+     "consumed": 0,
+     "onHand": 790,
+     "byFibre": [
+      {
+       "label": "Linen",
+       "value": 350
+      }
+     ]
+    },
+    "money": {
+     "total": 95.05000000000001,
+     "byProject": [
+      {
+       "label": "Wrap summer dress",
+       "value": 66
+      },
+      {
+       "label": "Winter waistcoat",
+       "value": 12.4
+      },
+      {
+       "label": "Fabric not in a project",
+       "value": 16.65
+      }
+     ],
+     "byCategory": [
+      {
+       "label": "Fabric",
+       "value": 64.75
+      },
+      {
+       "label": "Patterns",
+       "value": 14
+      },
+      {
+       "label": "Tools",
+       "value": 12.4
+      },
+      {
+       "label": "Thread",
+       "value": 3.9
+      }
+     ]
+    },
+    "activity": {
+     "days": 1,
+     "minutes": 60,
+     "avgMinPerDay": 60,
+     "timedDays": 1,
+     "byType": [
+      {
+       "label": "Store visit",
+       "value": 1,
+       "minutes": 60
+      }
+     ]
+    },
+    "timeline": []
+   }
+  },
+  {
+   "period": {
+    "kind": "month",
+    "y": 2026,
+    "m": 12
+   },
+   "result": {
+    "projects": {
+     "created": 1,
+     "completed": 0,
+     "inProgress": 1,
+     "onHold": 1,
+     "planned": 1,
+     "completionRate": 0
+    },
+    "fabric": {
+     "purchased": 0,
+     "consumed": 0,
+     "onHand": 790,
+     "byFibre": []
+    },
+    "money": {
+     "total": 0,
+     "byProject": [],
+     "byCategory": []
+    },
+    "activity": {
+     "days": 5,
+     "minutes": 425,
+     "avgMinPerDay": 106.25,
+     "timedDays": 4,
+     "byType": [
+      {
+       "label": "Machine sewing",
+       "value": 2,
+       "minutes": 235
+      },
+      {
+       "label": "Serger / overlocker",
+       "value": 1,
+       "minutes": 25
+      },
+      {
+       "label": "Cutting fabric",
+       "value": 1,
+       "minutes": 90
+      },
+      {
+       "label": "Cutting patterns",
+       "value": 1,
+       "minutes": 75
+      },
+      {
+       "label": "Preparing fabric",
+       "value": 1,
+       "minutes": 0
+      },
+      {
+       "label": "Finding patterns",
+       "value": 1,
+       "minutes": 0
+      }
+     ]
+    },
+    "timeline": []
+   }
+  }
+ ],
+ "stock": {
+  "s-f1": {
+   "onHand": 350,
+   "reserved": 260,
+   "free": 90,
+   "consumed": 0
+  },
+  "s-f2": {
+   "onHand": 120,
+   "reserved": 0,
+   "free": 120,
+   "consumed": 165
+  },
+  "s-f3": {
+   "onHand": 220,
+   "reserved": 120,
+   "free": 100,
+   "consumed": 0
+  },
+  "s-f4": {
+   "onHand": 100,
+   "reserved": 0,
+   "free": 100,
+   "consumed": 80
+  },
+  "s-f5": {
+   "onHand": 0,
+   "reserved": 220,
+   "free": 0,
+   "consumed": 0
+  }
+ },
+ "projects": {
+  "s-p1": {
+   "min": 538,
+   "cost": 66
+  },
+  "s-p2": {
+   "min": 580,
+   "cost": 27.3
+  },
+  "s-p3": {
+   "min": 68,
+   "cost": 59.199999999999996
+  },
+  "s-p4": {
+   "min": 125,
+   "cost": 7.7
+  },
+  "s-p5": {
+   "min": 0,
+   "cost": 0
+  }
+ }
+}

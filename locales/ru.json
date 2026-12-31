@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Дневник шитья",
+    "NSCameraUsageDescription": "Чтобы фотографировать ваши проекты и ткани.",
+    "NSPhotoLibraryUsageDescription": "Чтобы выбирать фото ваших проектов и тканей."
+  }
+}
