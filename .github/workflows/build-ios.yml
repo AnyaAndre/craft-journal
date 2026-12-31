@@ -1,0 +1,43 @@
+name: Build iPhone app
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: xcode-27
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm test
+      - run: npx expo prebuild --platform ios --no-install
+      - run: pod install
+        working-directory: ios
+      - name: Build without signing (Sideloadly signs it)
+        run: |
+          set -o pipefail
+          xcodebuild -workspace ios/SewingJournal.xcworkspace -scheme SewingJournal \
+            -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            build 2>&1 | tee xcodebuild.log | grep -E "error:|warning: .*fail|BUILD" || { tail -80 xcodebuild.log; exit 1; }
+      - name: Package the IPA
+        run: |
+          APP=build/Build/Products/Release-iphoneos/SewingJournal.app
+          test -f "$APP/main.jsbundle"
+          mkdir Payload
+          cp -R "$APP" Payload/
+          zip -qry SewingJournal.ipa Payload
+      - uses: actions/upload-artifact@v7
+        with:
+          path: SewingJournal.ipa
+          archive: false
+          if-no-files-found: error
+      - if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: build-log
+          path: xcodebuild.log
+          if-no-files-found: ignore
